@@ -57,7 +57,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'wsgi.application'
+WSGI_APPLICATION = 'diploma_frontend.wsgi.application'
 
 AUTH_USER_MODEL = 'accounts.User'
 
