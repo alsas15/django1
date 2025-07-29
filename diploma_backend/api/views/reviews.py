@@ -1,13 +1,16 @@
-from rest_framework.views import APIView
-from rest_framework.response import Response
 from rest_framework import status
+from rest_framework.response import Response
+from rest_framework.views import APIView
+
 from api.serializers.reviews import ReviewSerializer
+
 
 class ProductReviewView(APIView):
     """
     Работа с отзывом для конкретного продукта по id из URL.
     Например, POST /product/1/review
     """
+
     reviews = {}
 
     def post(self, request, id):
@@ -37,6 +40,7 @@ class ProductReviewsView(APIView):
     GET /reviews/?product_id=1 — получить отзывы
     POST /reviews/ с product_id в теле — добавить отзыв
     """
+
     reviews = {}
 
     def get(self, request):

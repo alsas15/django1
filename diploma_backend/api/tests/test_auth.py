@@ -2,7 +2,9 @@ import pytest
 
 
 def test_register(api_client):
-    response = api_client.post("/api/auth/register/?name=New+User&username=newuser&password=StrongPass123")
+    response = api_client.post(
+        "/api/auth/register/?name=New+User&username=newuser&password=StrongPass123"
+    )
     assert response.status_code == 200
     assert response.data["message"] == "User newuser registered successfully"
 
