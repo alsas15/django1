@@ -1,1 +1,5 @@
+accounts
+catalog
+diploma-frontend
 frontend
+orders

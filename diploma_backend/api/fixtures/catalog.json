@@ -1,0 +1,112 @@
+[
+    {
+        "model": "api.image",
+        "pk": 1,
+        "fields": {
+            "src": "/3.png",
+            "alt": "Image alt string"
+        }
+    },
+    {
+        "model": "api.tag",
+        "pk": 1,
+        "fields": {
+            "name": "Gaming"
+        }
+    },
+    {
+        "model": "api.product",
+        "pk": 1,
+        "fields": {
+            "category": 55,
+            "title": "video card",
+            "price": 500.67,
+            "count": 12,
+            "date": "Thu Feb 09 2023 21:39:52 GMT+0100 (Central European Standard Time)",
+            "description": "description of the product",
+            "freeDelivery": true,
+            "rating": 4.6,
+            "reviews_count": 5,
+            "images": [1],
+            "tags": [1]
+        }
+    },
+    {
+        "model": "api.saleitem",
+        "pk": 1,
+        "fields": {
+            "product": 1,
+            "salePrice": 200.67,
+            "dateFrom": "05-08",
+            "dateTo": "05-20"
+        }
+    },
+    {
+        "model": "api.review",
+        "pk": 1,
+        "fields": {
+            "product": 1,
+            "author": "Annoying Orange",
+            "email": "no-reply@mail.ru",
+            "text": "rewrewrwerewrwerwerewrwerwer",
+            "rate": 4,
+            "date": "2023-05-05 12:12"
+        }
+    },
+    {
+        "model": "api.specification",
+        "pk": 1,
+        "fields": {
+            "product": 1,
+            "name": "Size",
+            "value": "XL"
+        }
+    },
+    {
+    "model": "api.order",
+    "pk": 1,
+    "fields": {
+      "createdAt": "2023-05-05 12:12",
+      "fullName": "Annoying Orange",
+      "email": "no-reply@mail.ru",
+      "phone": "88002000600",
+      "deliveryType": "free",
+      "paymentType": "online",
+      "totalCost": 567.8,
+      "status": "accepted",
+      "city": "Moscow",
+      "address": "red square 1"
+    }
+  },
+  {
+    "model": "api.orderproduct",
+    "pk": 1,
+    "fields": {
+      "order": 1,
+      "product": 1,
+      "count": 2,
+      "price": 401.34
+    }
+  },
+  {
+    "model": "api.user",
+    "pk": 1,
+    "fields": {
+      "fullName": "Annoying Orange",
+      "email": "no-reply@mail.ru",
+      "phone": "88002000600",
+      "avatar": 1
+    }
+  },
+  {
+    "model": "api.payment",
+    "pk": 1,
+    "fields": {
+      "number": "9999999999999999",
+      "name": "Annoying Orange",
+      "month": "02",
+      "year": "2025",
+      "code": "123"
+    }
+  }
+]

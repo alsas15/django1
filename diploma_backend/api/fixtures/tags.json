@@ -1,0 +1,30 @@
+[
+  {
+    "model": "api.tag",
+    "pk": 1,
+    "fields": {
+      "name": "Новинка"
+    }
+  },
+  {
+    "model": "api.tag",
+    "pk": 2,
+    "fields": {
+      "name": "Скидка"
+    }
+  },
+  {
+    "model": "api.tag",
+    "pk": 3,
+    "fields": {
+      "name": "Хит"
+    }
+  },
+  {
+    "model": "api.tag",
+    "pk": 4,
+    "fields": {
+      "name": "Для дома"
+    }
+  }
+]
