@@ -150,4 +150,3 @@ MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
 
 APPEND_SLASH = False
-
